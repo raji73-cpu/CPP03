@@ -2,7 +2,7 @@ NAME		= fragTrap
 CXX			= c++
 CXXFLAGS	= -Wall -Wextra -Werror -std=c++98
 
-SRCS		= FragTrap.cpp ClapTrap.cpp main.cpp
+SRCS		= FragTrap.cpp ClapTrap.cpp main.cpp ScavTrap.cpp
 OBJS		= $(SRCS:.cpp=.o)
 
 all: $(NAME)
